@@ -487,10 +487,11 @@ body {
 .see-all:hover { gap: 8px; }
 
 .projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  
+ display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.4rem;
-  margin-top: 2.5rem;
+  margin-bottom: 2rem;
 }
 
 .project-card {
@@ -568,6 +569,13 @@ body {
 
 .project-link:hover { gap: 8px; }
 
+/* MOBILE FIX — stack cards vertically */
+@media (max-width: 768px) {
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ================================
    SKILL PREVIEW
 ================================ */
@@ -578,15 +586,14 @@ body {
 }
 
 .cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 220px));
-    gap: 20px;
-  
+   display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
+  margin-bottom: 2rem;
 }
+  
 
 .card {
-  width: 225px;
-  height: 225px;
   padding: 1.8rem;
   background: var(--white);
   border: 1px solid #ddd;
@@ -622,6 +629,13 @@ body {
   color: #00C4CC;
   justify-content: flex-start;
   margin-bottom: 15px;
+}
+
+/* MOBILE FIX — stack cards vertically */
+@media (max-width: 768px) {
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
 }
 
 
