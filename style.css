@@ -629,52 +629,63 @@ body {
    CONTACT PREVIEW
 ================================ */
 .contact-section {
-  background-color: var(--white);
-  padding: 80px 6%;
+  padding: 60px 6%;
+}
+
+.contact-text {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 3rem;
+}
+
+.contact-text p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
 }
 
 .contact-cards {
-  display: flex;
-  gap: 20px;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+  margin-bottom: 2rem;
 }
 
 .contact-card {
-  width: 280px;
-  height: 250px;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
   padding: 1.8rem;
   background: var(--white);
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  transition: all 0.3s ease;
+  transition: all 0.25s;
 }
 
 .contact-card:hover {
-   border-color: var(--teal);
+  border-color: var(--teal);
   transform: translateY(-5px);
   box-shadow: 0 16px 40px rgba(0,196,204,0.08);
 }
 
 .contact-card h3 {
-  font-size: 20px;
-  margin-bottom: 15px;
-  color: #00C4CC;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 1rem;
 }
 
-.contact-text {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-bottom: 40px;
+.contact-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.8;
 }
 
-.contact-text .section-bar {
-    margin: 15px auto 25px;
-}
-
-.contact-text p:last-child {
-    max-width: 650px;
-    text-align: center;
+/* MOBILE FIX — stack cards vertically */
+@media (max-width: 768px) {
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ================================
