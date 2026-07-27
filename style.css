@@ -183,7 +183,7 @@ body {
 
 .slideshow {
   position: relative;
-  width: 80%;
+  width: 90%;
   height: 600px;
 }
 
@@ -571,8 +571,8 @@ body {
 
 /* MOBILE FIX — stack cards vertically */
 @media (max-width: 768px) {
-  .contact-cards {
-    grid-template-columns: 1fr;
+  .projects-grid {
+       grid-template-columns: 1fr;
   }
 }
 
@@ -633,7 +633,7 @@ body {
 
 /* MOBILE FIX — stack cards vertically */
 @media (max-width: 768px) {
-  .contact-cards {
+  .skills-grid {
     grid-template-columns: 1fr;
   }
 }
