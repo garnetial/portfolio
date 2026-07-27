@@ -633,7 +633,7 @@ body {
 
 /* MOBILE FIX — stack cards vertically */
 @media (max-width: 768px) {
-  .skills-grid {
+  .cards {
     grid-template-columns: 1fr;
   }
 }
